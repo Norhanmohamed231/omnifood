@@ -1,0 +1,360 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background-color: #fff0e6;
+    padding: 70px 0;
+}
+.navbar li a{
+    transition: transform 0.3s ease;
+}
+.navbar li a:hover{
+    transform: translateY(-5px);
+    color: #f77f00;
+
+}
+.hero-contain {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn-orange {
+    background-color: #f77f00;
+    color: white;
+    width: 200px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s;
+}
+
+.btn-orange:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 6px 15px rgba(247, 127, 0, 0, 0.4);
+    background: #ff9220;
+    color:#131010 !important;
+}
+
+.steps .number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ccc;
+}
+
+.meal-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial {
+    background-color: #fff0e6;
+    padding: 70px 0;
+}
+
+footer {
+    background: #f8f9fa;
+    padding: 40px 0;
+    font-size: 14px;
+}
+
+.meals-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.meals-section h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.meal-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.meal-card:hover {
+    transform: translateY(-10px);
+}
+
+.meal-img {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.tag {
+    display: inline-block;
+    background: #e6f4ea;
+    color: #0a8f47;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.calories {
+    color: #ff6b35;
+    font-weight: bold;
+}
+
+.see-all {
+    margin-top: 30px;
+    display: inline-block;
+    color: #ff6b35;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.see-all:hover {
+    text-decoration: underline;
+}
+
+.testimonials-section {
+    padding: 60px 0;
+}
+
+
+.testimonial-box {
+    background-color: #fdf2e9;
+    padding: 50px 40px;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.testimonial-box h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.testimonial p {
+    font-size: 15px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.testimonial small {
+    font-weight: bold;
+    color: #444;
+}
+
+.testimonial img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    height: 100%;
+}
+
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+footer a {
+  display: inline-block; 
+  text-decoration: none;
+  color: #131010;
+  transition: transform 0.4s ease, color 0.4s ease;
+}
+
+
+footer a:hover {
+  color: #f77f00;
+  transform: translateX(5px); 
+}
+@media (max-width: 992px) {
+    .gallery img {
+        height: 120px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.reveal:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.reveal:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.reveal:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.reveal:nth-child(4) {
+    animation-delay: 0.8s;
+}
+
+.reveal:nth-child(5) {
+    animation-delay: 1s;
+}
+
+.reveal:nth-child(6) {
+    animation-delay: 1.2s;
+}
+
+.reveal:nth-child(7) {
+    animation-delay: 1.4s;
+}
+
+.reveal:nth-child(8) {
+    animation-delay: 1.6s;
+}
+
+
+.testimonial {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+.gallery img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .hero {
+        overflow: clip;
+    }
+
+    .hero-contain>* {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: heroFadeUp .9s ease forwards;
+    }
+
+    .hero-contain h1 {
+        animation-delay: .1s;
+    }
+
+    .hero-contain p {
+        animation-delay: .25s;
+    }
+
+    .hero-contain .btn-orange {
+        animation-delay: .4s;
+    }
+
+    .hero .col-md-6.text-center img {
+        opacity: 0;
+        transform: translateX(40px) scale(.98);
+        animation: heroImgIn 1s ease forwards .3s;
+        transition: transform .4s ease, filter .4s ease;
+    }
+
+    .hero .col-md-6.text-center img:hover {
+        transform: translateX(40px) scale(1.02);
+        filter: saturate(1.08) contrast(1.02);
+    }
+
+    .steps .number:hover {
+        transform: translateY(-4px) scale(1.04);
+        color: #f77f00;
+        text-shadow: 0 6px 18px rgba(247, 127, 0, .25);
+    }
+
+    .steps img {
+        transition: transform .35s ease, box-shadow .35s ease, filter .35s ease;
+        border-radius: 14px;
+    }
+
+    .steps img:hover {
+        transform: translateZ(0) scale(1.03);
+        box-shadow: 0 10px 26px rgba(0, 0, 0, .12);
+        filter: saturate(1.05);
+    }
+}
+
+
+@keyframes heroFadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroImgIn {
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+@keyframes stepIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes stepImgLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes stepImgRight {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes stepTextUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

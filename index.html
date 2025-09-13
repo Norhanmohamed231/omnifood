@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Omnifood</title>
+        
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+            rel="stylesheet">
+        <link rel="stylesheet" href="CSS/style.css">
+    </head>
+    <body>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg bg-light">
+            <div class="container"><img src="images/omnifood-logo.png"
+                    width="130px">
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#">How it
+                                works</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Meals</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Testimonials</a></li>
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Pricing</a></li>
+                        <li class="nav-item"><a class="btn btn-orange ms-3"
+                                href="#">Try for free</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="row align-items-center ">
+                    <div class="col-md-6 hero-contain">
+                        <h1 class="fw-bold">A healthy meal delivered to your
+                            door, every single day</h1>
+                        <p>The smart 365-days-per-year food subscription that
+                            will make you eat healthy again. Tailored to your
+                            personal tastes and nutritional needs.</p>
+                        <a href="#" class="btn btn-orange ">Start eating
+                            well</a>
+                        <p class="mt-3"><strong>250,000+</strong> meals
+                            delivered last year!</p>
+                    </div>
+                    <div class="col-md-6 text-center">
+
+                        <img src="images/hero.png" alt="Hero"
+                            class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Steps -->
+        <section class="steps py-5">
+            <div class="container">
+                <h2 class="fw-bold text-center mb-5">Your daily dose of health
+                    in 3 simple steps</h2>
+                <div class="row g-5 align-items-center">
+                    <div class="col-md-6 order-md-1 text-center">
+                        <img src="images/app/app-screen-1.png" width='250px'
+                            class="img-fluid" alt="Step 1">
+                    </div>
+                    <div class="col-md-6 order-md-0">
+                        <div class="number">01</div>
+                        <h5 class="fw-bold">Tell us what you like (and what
+                            not)</h5>
+                        <p>Never again waste time thinking about what to eat!
+                            Omnifood AI will create a 100% personalized weekly
+                            meal plan just for you.</p>
+                    </div>
+                </div>
+
+                <div class="row g-5 align-items-center mt-5">
+                    <div class="col-md-6 text-center">
+                        <img src="images/app/app-screen-2.png" width='250px'
+                            class="img-fluid" alt="Step 2">
+                    </div>
+                    <div class="col-md-6">
+                        <div class="number">02</div>
+                        <h5 class="fw-bold">Approve your weekly meal plan</h5>
+                        <p>Once per week, approve the meal plan generated for
+                            you by Omnifood AI. Change ingredients, swap entire
+                            meals, or add your own recipes.</p>
+                    </div>
+                </div>
+
+                <div class="row g-5 align-items-center mt-5">
+                    <div class="col-md-6 order-md-1 text-center">
+                        <img src="images/app/app-screen-3.png" width='250px'
+                            class="img-fluid" alt="Step 3">
+                    </div>
+                    <div class="col-md-6 order-md-0">
+                        <div class="number">03</div>
+                        <h5 class="fw-bold">Receive meals at convenient
+                            time</h5>
+                        <p>Our best chefs cook your selected meal every day and
+                            deliver it to your door whenever works best for
+                            you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="meals-section container">
+            <p class="text-uppercase text-warning fw-bold">Meals</p>
+            <h2>Omnifood AI chooses from 5,000+ recipes</h2>
+
+            <div class="row g-4 mt-4 justify-content-center ">
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card meal-card ">
+                        <img
+                            src="images/meals/meal-1.jpg"
+                            class="meal-img card-img-top" alt="Japanese Gyozas">
+                        <div class="card-body text-start">
+                            <span class="tag">Vegetarian</span>
+                            <h5 class="card-title mt-2">Japanese Gyozas</h5>
+                            <div class="meal-info">
+                                <p><i class="bi bi-fire"></i><span
+                                        class="calories">650</span> calories</p>
+                                <p><i class="bi bi-knife"></i>NutriScore ®
+                                    74</p>
+                                <p><i class="bi bi-star-fill"></i>4.9 rating
+                                    (537)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card meal-card">
+                        <img
+                            src="images/meals/meal-2.jpg"
+                            class="meal-img card-img-top" alt="Avocado Salad">
+                        <div class="card-body text-start">
+                            <span class="tag">Vegan</span>
+                            <span class="tag"
+                                style="background:#fff1e6;color:#d35400;">Paleo</span>
+                            <h5 class="card-title mt-2">Avocado Salad</h5>
+                            <div class="meal-info">
+                                <p><i class="bi bi-fire"></i><span
+                                        class="calories">400</span> calories</p>
+                                <p><i class="bi bi-knife"></i>NutriScore ®
+                                    92</p>
+                                <p><i class="bi bi-star-fill"></i>4.8 rating
+                                    (441)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card meal-card">
+                        <img
+                            src="images/meals/meal-3.jpg"
+                            class="meal-img card-img-top" alt="Japanese Gyozas">
+                        <div class="card-body text-start">
+                            <span class="tag">Vegetarian</span>
+                            <h5 class="card-title mt-2">Japanese Gyozas</h5>
+                            <div class="meal-info">
+                                <p><i class="bi bi-fire"></i><span
+                                        class="calories">650</span> calories</p>
+                                <p><i class="bi bi-knife"></i>NutriScore ®
+                                    74</p>
+                                <p><i class="bi bi-star-fill"></i>4.9 rating
+                                    (537)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" class="see-all">See all recipes →</a>
+        </section>
+
+        <!-- Testimonials Section -->
+
+        <section class="testimonials-section container">
+            <div class="row  align-items-stretch">
+
+                <!-- Testimonials -->
+                <div class="col-lg-6 d-flex">
+                    <div class="testimonial-box w-100 h-100">
+                        <p
+                            class="text-uppercase text-warning fw-bold">Testimonials</p>
+                        <h2>Once you try it, you can't go back</h2>
+
+                        <div class="testimonials-grid">
+                            <!-- Testimonial 1 -->
+                            <div class="testimonial">
+                                <img
+                                    src="https://randomuser.me/api/portraits/men/71.jpg"
+                                    alt="User">
+                                <p>Inexpensive, healthy and great-tasting meals,
+                                    without even having to order manually! It
+                                    feels
+                                    truly magical.</p>
+                                <small>— Dave Bryson</small>
+                            </div>
+
+                            <!-- Testimonial 2 -->
+                            <div class="testimonial">
+                                <img
+                                    src="https://randomuser.me/api/portraits/men/44.jpg"
+                                    alt="User">
+                                <p>The AI algorithm is crazy good, it chooses
+                                    the
+                                    right meals for me every time. It's amazing
+                                    not
+                                    to worry about food anymore!</p>
+                                <small>— Ben Hadley</small>
+                            </div>
+
+                            <!-- Testimonial 3 -->
+                            <div class="testimonial">
+                                <img
+                                    src="https://randomuser.me/api/portraits/men/75.jpg"
+                                    alt="User">
+                                <p>Omnifood is a life saver! I just started a
+                                    company, so there's no time for cooking. I
+                                    couldn't live without my daily meals
+                                    now!</p>
+                                <small>— Steve Miller</small>
+                            </div>
+
+                            <!-- Testimonial 4 -->
+                            <div class="testimonial">
+                                <img
+                                    src="https://randomuser.me/api/portraits/men/40.jpg"
+                                    alt="User">
+                                <p>I got Omnifood for the whole family, and it
+                                    frees
+                                    up so much time! Plus, everything is organic
+                                    and
+                                    vegan and without plastic.</p>
+                                <small>— Hannah Smith</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery -->
+                <div class="col-lg-6">
+                    <div class="gallery w-100 h-100">
+                        <img src="images/gallery/gallery-1.jpg" alt="food1">
+                        <img src="images/gallery/gallery-2.jpg" alt="food2">
+                        <img src="images/gallery/gallery-3.jpg" alt="food3">
+                        <img src="images/gallery/gallery-4.jpg" alt="food4">
+                        <img src="images/gallery/gallery-5.jpg" alt="food5">
+                        <img src="images/gallery/gallery-6.jpg" alt="food6">
+                        <img src="images/gallery/gallery-7.jpg" alt="food7">
+                        <img src="images/gallery/gallery-8.jpg" alt="food8">
+                        <img src="images/gallery/gallery-9.jpg" alt="food9">
+                        <img src="images/gallery/gallery-10.jpg" alt="food10">
+                        <img src="images/gallery/gallery-11.jpg" alt="food11">
+                        <img src="images/gallery/gallery-12.jpg" alt="food12">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <!-- logo -->
+                    <div class="col-md-3 mb-3">
+                        <img src="images/omnifood-logo.png" width="130px">
+                        <p class="m-4">© 2025 Omnifood, Inc. All rights
+                            reserved.</p>
+                    </div>
+
+                    <!-- contact -->
+                    <div class="col-md-3 mb-3">
+                        <h4>Contact us</h4>
+                        <p>623 Harrison St, 2nd Floor<br>San Francisco, CA
+                            94107</p>
+                        <p>415-201-6370<br>hello@omnifood.com</p>
+                    </div>
+
+                    <!-- account -->
+                    <div class="col-md-3 mb-3">
+                        <h4>Account</h4>
+                        <p><a href="#">Create account</a><br>
+                            <a href="#">Sign in</a><br>
+                            <a href="#">iOS app</a><br>
+                            <a href="#">Android app</a></p>
+                    </div>
+
+                    <!-- company -->
+                    <div class="col-md-3 mb-3">
+                        <h4>Company</h4>
+                        <p><a href="#">About Omnifood</a><br>
+                            <a href="#">For Business</a><br>
+                            <a href="#">Cooking partners</a><br>
+                            <a href="#">Careers</a></p>
+                    </div>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-md-12">
+                        <h4>Resources</h4>
+                        <p><a href="#">Recipe directory</a> • <a
+                                href="#">Help center</a> • <a
+                                href="#">Privacy & terms</a></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap JS v5 -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+</html>
